@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu</title>
+    <link rel="stylesheet" href="Menue.css">
+  </head>
+  <body>
+           <section>
+                <div id="heading-menue">
+                        <h2>Over Menu</h2>      
+                </div>            
+           </section>     
+
+           <section id="selectedItemPage">
+            <p class="total">Total:<span class="totalItmCount">0</span></p>
+            <ul class="ItmList">
+            </ul>
+            <p class="bill">TotalBill:<span class="totalbill">0</span></p>
+
+            <button onclick="final()" class="btnorder">FinalOrder</button>
+           </section>
+           
+           <section>
+        <div id="maindesing-menue">
+       <img src="images (4)spon.jpeg" alt="img">
+                           
+         <div class="menu-item">
+        <ul>
+            <li>HalfPlate - 70 <button onclick="add('HalfPlate', 70)">Order</button></li> 
+               
+
+            <li>FullPlate - 100 <button onclick="add('FullPlate' , 100)">order</button></li>  
+              
+
+            <li>HalfPlateChicken - 150 <button onclick="add('HalfPlateChicken' , 150)">order</button> </li> 
+                    
+
+            <li>FullPlateChicken - 200 <button onclick="add('FullPlateChicken' , 200)">order</button> </li>   
+                
+
+            <li>Coldrink - 80 <button onclick="add('Coldrink' , 80)">order</button></li> 
+                                 
+       </ul>
+           </div>
+            </div>           
+       </section>
+
+       <script src="app.js"></script>
+
+  </body>
+</html>

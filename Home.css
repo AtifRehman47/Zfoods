@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;                          
+}
+body{
+      background-image:url(istockphoto-1345624336-612x612.jpg) ; 
+      background-size: cover;    
+      background-repeat: no-repeat;  
+      object-fit: cover;  
+                   
+}
+
+.navbar { 
+         
+       margin: 10px;
+       align-items: center;
+       justify-content: space-between;
+       display: flex;  
+       flex-wrap: wrap;  
+       color: white;                 
+}
+.navbar .heading{
+        color: white;   
+        margin-right: 20px;  
+        font-size: 24px;
+          
+}
+.navbar ul{
+  padding: 0;
+  margin: 0;
+}
+ .navbar ul li {
+         list-style: none; 
+         display: inline-block;
+         padding: 10px;    
+                      
+}
+.navbar li a{
+         color: white;  
+         font-weight: bold;  
+         text-decoration: none;                 
+} 
+
+@media(max-width:600px){
+  .navbar{
+    flex-direction: column;
+    align-items: flex-start;
+    
+  }
+
+  .navbar ul{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .navbar ul li {
+    padding: 8px 0;
+  }
+}
+
+/* home  */
+
+/* General Section Style (optional) */
+#home {
+  text-align: center;
+  padding: 100px 20px;
+  
+}
+
+/* Fade in from top for h1 */
+#home h1 {
+  animation: fadeInDown 1s ease-in-out forwards;
+  color: white;
+  font-size: 80px;
+}
+
+/* Fade in from left for paragraph */
+#home p {
+  opacity: 0;
+  animation: fadeInLeft 1.5s ease-in-out forwards;
+  animation-delay: 0.5s;
+  color: white;
+  font-weight: bold;
+}
+
+/* Slide in and scale the button */
+#home button {
+  opacity: 0;
+  animation: scaleUp 1s ease-in-out forwards;
+  animation-delay: 1s;
+}
+
+/* Animate <a> inside button (optional for smooth hover) */
+#home button a {
+  text-decoration: none;
+  color: white;
+  background-color: #ff6f00;
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+#home button a:hover {
+  background-color: #e65100;
+}
+
+/* KEYFRAMES */
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Gallary  */
+
+#gallary{
+  margin-top: 350px;
+}
+#gallary h2{
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  font-size: 80px;
+}
+ .img-gallary{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  justify-content: center;
+  
+}
+.img-gallary img{
+  width: 250px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 2rem;
+   box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+   transition: transfrom 0.3s ease;
+}
+
+.img-gallary img:hover{
+  transform: scale(1.05);
+}
+
+
+/* Features */ 
+
+ #Features{
+         margin-top: 50px;
+         text-align: center;      
+         color: white;             
+}
+#Features h2{
+            font-size: 80px;                  
+}
+#Features ul li {
+          font-weight: bold;                    
+} 
+
+
+/* coustumers  */
+
+#customers {
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+#customers h2 {
+  font-size: 50px;
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+#customers .total {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.customer-review {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.customer-review img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.review-text {
+  max-width: 400px;
+  background-color: #333;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.review-text p {
+  font-size: 18px;
+  font-style: italic;
+}
+.review-text strong {
+  display: block;
+  margin-top: 10px;
+  color: #ffcc00;
+}
+
+/* footer  */
+
+footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 16px;
+  margin-top: 50px;
+}
+
+footer p {
+  margin: 0;
+}
+

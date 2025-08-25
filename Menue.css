@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(28, 27, 27);
+  font-family: sans-serif;
+  position: relative;
+  min-height: 100vh;
+  padding-top: 30px;
+}
+
+/* Heading */
+#heading-menue {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#heading-menue h2 {
+  font-weight: bold;
+  font-size: 50px;
+  color: #f39c12;
+}
+
+/* Main menu centered */
+#maindesing-menue {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 40px 40px 0 0;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Image */
+#maindesing-menue img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 40px 40px 0 0;
+}
+
+/* Menu items */
+.menu-item ul {
+  list-style: none;
+  padding: 20px;
+  font-size: 18px;
+}
+
+.menu-item li {
+  margin-bottom: 15px;
+  word-break: break-word;
+}
+
+.menu-item button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  background-color: #f39c12;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.menu-item button:hover {
+  background-color: #d68910;
+}
+
+/* Selected Item Page (initially hidden on right side) */
+#selectedItemPage {
+  position: absolute;
+  top: 100px;
+  right: 30px;
+  width: 300px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 2rem;
+  text-align: center;
+  display: none; /* hidden by default */
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+#selectedItemPage .total,
+#selectedItemPage .bill {
+  font-weight: bold;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+/* Responsive Adjustment */
+@media (max-width: 768px) {
+  #selectedItemPage {
+    position: static;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  #maindesing-menue {
+    width: 95%;
+  }
+}
+.btnorder{
+        color: rgb(244, 237, 237);
+        font-weight: bold;
+        border: none;     
+        background-color: brown;  
+        width: 100px;     
+        padding: 10px;       
+}
+.btnorder:hover{
+         cursor: pointer;                     
+}
